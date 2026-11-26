@@ -25,13 +25,20 @@
     python rdm-berlin-noise.py structure -h     # 生成结构文件的可选参数
     python rdm-berlin-noise.py commands -h      # 生成指令包的可选参数
 
-Copyright © 2023 Team-Ryoun: 金羿("Eilles Wan")
+Copyright © 2026-present 金羿Eilles
+版权所有 © 2026至今 金羿Eilles
 
-   Licensed under the Apache License, Version 2.0
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
 
-       http://www.apache.org/licenses/LICENSE-2.0
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 """
 
 import argparse
