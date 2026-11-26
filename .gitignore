@@ -10,6 +10,7 @@ Cookie.txt
 *.json
 *.bdx
 upBDX-old.py
+/SmartClass/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
